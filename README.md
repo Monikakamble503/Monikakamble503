@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 
 - 📫 How to reach me **monikakamble800@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1I3jFuqzRxxyeVN53hvzNMJfehQRPYWhC/view?usp=sharing](https://drive.google.com/file/d/1I3jFuqzRxxyeVN53hvzNMJfehQRPYWhC/view?usp=sharing)
+- 📄 Know about my experiences [https://drive.google.com/file/d/1I3jFuqzRxxyeVN53hvzNMJfehQRPYWhC/view?usp=sharing](https://drive.google.com/file/d/1PMNNTzdTn6_7UOuB6UvEqqEwdqXnf3mI/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
